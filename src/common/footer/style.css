@@ -1,36 +1,117 @@
 footer {
   background-color: #0f3460;
-  padding: 100px 0;
+  padding: 80px 0;
   color: #fff;
 }
+
 footer h1 {
-  margin-bottom: 30px;
+  margin-bottom: 25px;
   color: #e94560;
   font-weight: 800;
   font-style: italic;
 }
-footer .img {
-  background-color: #0c2a4d;
-  padding: 15px 20px;
-  border-radius: 5px;
-}
-footer .img i {
-  font-size: 20px;
-  margin: 5px;
-}
-footer .img span {
-  margin-top: 5px;
-}
+
 footer p {
   font-size: 14px;
   font-weight: 300;
-  opacity: 0.5;
+  opacity: 0.7;
   margin-bottom: 20px;
+  line-height: 1.6;
 }
+
 footer h2 {
   margin-bottom: 20px;
+  font-size: 18px;
+  font-weight: 600;
 }
+
 footer li {
   margin-bottom: 10px;
-  opacity: 0.5;
+  opacity: 0.7;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+footer li:hover {
+  opacity: 1;
+}
+
+footer .icon {
+  margin-top: 20px;
+  gap: 15px;
+}
+
+footer .img {
+  background-color: #0c2a4d;
+  padding: 12px 18px;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+}
+
+footer .img i {
+  font-size: 20px;
+}
+
+footer .img span {
+  font-size: 14px;
+  font-weight: 500;
+}
+
+/* GRID SYSTEM */
+.grid2 {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 40px;
+}
+
+/* ---------------------- */
+/* RESPONSIVE */
+/* ---------------------- */
+
+/* TABLET */
+@media (max-width: 992px) {
+  .grid2 {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+  }
+
+  footer {
+    padding: 60px 0;
+  }
+}
+
+/* MOBILE */
+@media (max-width: 600px) {
+  .grid2 {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  footer {
+    padding: 50px 20px;
+  }
+
+  footer h1 {
+    font-size: 22px;
+  }
+
+  footer h2 {
+    font-size: 16px;
+  }
+
+  footer p,
+  footer li {
+    font-size: 13px;
+  }
+
+  footer .img {
+    padding: 10px 14px;
+  }
+
+  footer .img i {
+    font-size: 18px;
+  }
 }

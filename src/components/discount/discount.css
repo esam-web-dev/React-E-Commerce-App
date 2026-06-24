@@ -1,0 +1,81 @@
+/* WRAPPER */
+.Discount {
+  padding: 50px 0;
+}
+
+/* BOX */
+.discount-box {
+  background: #fff;
+  padding: 15px;
+  margin: 10px;
+  border-radius: 8px;
+  text-align: center;
+  transition: 0.3s;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.discount-box:hover {
+  transform: translateY(-5px);
+}
+
+/* IMAGE */
+.discount-box .img {
+  width: 100%;
+  height: 180px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.discount-box .img img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+/* TEXT */
+.discount-box h4 {
+  font-size: 15px;
+  margin-bottom: 5px;
+}
+
+.discount-box span {
+  font-size: 16px;
+  font-weight: 600;
+  color: #e94560;
+}
+
+/* ---------------------- */
+/* RESPONSIVE */
+/* ---------------------- */
+
+@media (max-width: 992px) {
+  .discount-box .img {
+    height: 150px;
+  }
+}
+
+@media (max-width: 768px) {
+  .discount-box {
+    padding: 12px;
+  }
+
+  .discount-box .img {
+    height: 130px;
+  }
+}
+
+@media (max-width: 480px) {
+  .discount-box .img {
+    height: 120px;
+  }
+
+  .discount-box h4 {
+    font-size: 13px;
+  }
+
+  .discount-box span {
+    font-size: 14px;
+  }
+}

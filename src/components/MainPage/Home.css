@@ -1,29 +1,73 @@
-.homeSlide h1 {
-  font-size: 45px;
-  line-height: 55px;
-  margin: 50px 0 20px 0;
+/* CATEGORY CLEAN VERSION */
+.category-clean {
+  width: 250px;
+  background: #fff;
+  padding: 15px;
+  border-radius: 8px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+  height: fit-content;
 }
-.homeSlide p {
-  margin: 20px 0;
+
+/* كل عنصر */
+.category-clean .cat-item {
+  display: block; /* أهم شي: بدون فليكس */
+  text-align: center;
+  padding: 15px 10px;
+  border-bottom: 1px solid #eee;
+  transition: 0.3s;
+  cursor: pointer;
 }
-.homeSlide ul {
-  position: absolute;
-  bottom: 20px;
+
+.category-clean .cat-item:last-child {
+  border-bottom: none;
 }
-.homeSlide ul li {
-  border: 2px solid #b8b7b7;
-  border-radius: 50%;
-  padding: 10px;
+
+.category-clean .cat-item:hover {
+  background: #f6f9fc;
 }
-.homeSlide ul li button {
-  background: transparent !important;
-  color: transparent !important;
+
+/* الصورة */
+.category-clean img {
+  width: 45px;
+  height: 45px;
+  object-fit: contain;
+  margin-bottom: 8px;
 }
-.homeSlide ul li button::before {
-  font-size: 15px !important;
-  color: #0f3460;
-  position: absolute;
-  top: 2px;
-  left: 0;
-  margin: auto;
+
+/* الاسم */
+.category-clean span {
+  display: block;
+  font-size: 15px;
+  font-weight: 500;
+}
+
+/* ---------------------- */
+/* RESPONSIVE */
+/* ---------------------- */
+
+@media (max-width: 768px) {
+  .category-clean {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    padding: 20px;
+  }
+
+  .category-clean .cat-item {
+    border-bottom: none;
+    background: #fff;
+    border-radius: 6px;
+    padding: 12px;
+  }
+}
+
+@media (max-width: 480px) {
+  .category-clean {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .category-clean span {
+    font-size: 13px;
+  }
 }
