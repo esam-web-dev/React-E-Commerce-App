@@ -1,0 +1,22 @@
+{
+  "files": {
+    "main.css": "/React-E-Commerce-App/static/css/main.178db0e6.css",
+    "main.js": "/React-E-Commerce-App/static/js/main.bd80d093.js",
+    "static/media/fa-solid-900.woff2": "/React-E-Commerce-App/static/media/fa-solid-900.ce9a3fa740bd60b4ac3b.woff2",
+    "static/media/fa-brands-400.woff2": "/React-E-Commerce-App/static/media/fa-brands-400.f276979f97f1cf375d23.woff2",
+    "static/media/fa-regular-400.woff2": "/React-E-Commerce-App/static/media/fa-regular-400.cfbad32c79d9dda6af4a.woff2",
+    "static/media/logo.svg": "/React-E-Commerce-App/static/media/logo.6172109437bb6cb48eb8dc1f65c9964c.svg",
+    "static/media/fa-v4compatibility.woff2": "/React-E-Commerce-App/static/media/fa-v4compatibility.296da06936a3373940c8.woff2",
+    "static/media/slick.svg": "/React-E-Commerce-App/static/media/slick.2630a3e3eab21c607e21.svg",
+    "static/media/slick.eot": "/React-E-Commerce-App/static/media/slick.a4e97f5a2a64f0ab1323.eot",
+    "static/media/slick.ttf": "/React-E-Commerce-App/static/media/slick.c94f7671dcc99dce43e2.ttf",
+    "static/media/slick.woff": "/React-E-Commerce-App/static/media/slick.295183786cd8a1389865.woff",
+    "index.html": "/React-E-Commerce-App/index.html",
+    "main.178db0e6.css.map": "/React-E-Commerce-App/static/css/main.178db0e6.css.map",
+    "main.bd80d093.js.map": "/React-E-Commerce-App/static/js/main.bd80d093.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.178db0e6.css",
+    "static/js/main.bd80d093.js"
+  ]
+}
